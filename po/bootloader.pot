@@ -22,7 +22,7 @@ msgstr ""
 "#-#-#-#-#  bootloader.js.pot (PACKAGE VERSION)  #-#-#-#-#\n"
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-08-31 09:53+0300\n"
+"POT-Creation-Date: 2026-12-09 14:22+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -39,7 +39,7 @@ msgstr ""
 "#-#-#-#-#  bootloader.metainfo.pot (PACKAGE VERSION)  #-#-#-#-#\n"
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-11-24 10:14+0200\n"
+"POT-Creation-Date: 2026-04-24 10:45+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -68,10 +68,6 @@ msgstr ""
 msgid "Autodetect by grub2"
 msgstr ""
 
-#: src/app.tsx:216
-msgid "Bootloader service (bootkit) is not active"
-msgstr ""
-
 #: src/app.tsx:251
 msgid "Boot Options"
 msgstr ""
@@ -90,6 +86,10 @@ msgstr ""
 
 #: src/app.tsx:174
 msgid "Bootloader config doesn't match the selected snapshot."
+msgstr ""
+
+#: src/app.tsx:216
+msgid "Bootloader service (bootkit) is not active"
 msgstr ""
 
 #: src/pages/snapshots.tsx:97
